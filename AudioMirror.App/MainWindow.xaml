@@ -1,0 +1,60 @@
+<Window x:Class="AudioMirror.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:AudioMirror.App"
+        mc:Ignorable="d"
+        Title="Audio Mirroring" Height="720" Width="1100">
+    <DockPanel Background="#0e1625" LastChildFill="True">
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="10">
+            <Button Content="Refresh" Width="110" Margin="0,0,10,0" Command="{Binding RefreshCommand}" />
+            <TextBlock Text="Active sessions" FontSize="18" Foreground="White" VerticalAlignment="Center" />
+        </StackPanel>
+        <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+            <ItemsControl ItemsSource="{Binding Sessions}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Border BorderBrush="#1b2b44" BorderThickness="1" CornerRadius="6" Margin="10" Padding="10" Background="#14213a">
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="*" />
+                                </Grid.RowDefinitions>
+                                <StackPanel Orientation="Horizontal" Grid.Row="0" VerticalAlignment="Center">
+                                    <Ellipse Width="12" Height="12" Fill="{Binding StateColor}" Margin="0,0,8,0" />
+                                    <TextBlock Text="{Binding DisplayName}" FontSize="16" FontWeight="Bold" Foreground="White" Margin="0,0,8,0" />
+                                    <TextBlock Text="{Binding ProcessName}" Foreground="#9eb1ce" />
+                                    <TextBlock Text="PID: " Foreground="#52688f" Margin="16,0,0,0" />
+                                    <TextBlock Text="{Binding ProcessId}" Foreground="#9eb1ce" />
+                                    <TextBlock Text="Device: " Foreground="#52688f" Margin="16,0,0,0" />
+                                    <TextBlock Text="{Binding DeviceName}" Foreground="#9eb1ce" />
+                                </StackPanel>
+                                <Grid Grid.Row="1" Margin="0,10,0,0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="2*" />
+                                        <ColumnDefinition Width="1*" />
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Orientation="Vertical" Grid.Column="0">
+                                        <TextBlock Text="Select target devices" Foreground="#9eb1ce" Margin="0,0,0,6" />
+                                        <ItemsControl ItemsSource="{Binding Devices}">
+                                            <ItemsControl.ItemTemplate>
+                                                <DataTemplate>
+                                                    <CheckBox Content="{Binding Name}" IsChecked="{Binding IsSelected, Mode=TwoWay}" Foreground="White" Margin="0,2,0,2" />
+                                                </DataTemplate>
+                                            </ItemsControl.ItemTemplate>
+                                        </ItemsControl>
+                                    </StackPanel>
+                                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Grid.Column="1" VerticalAlignment="Center">
+                                        <Button Content="Start" Command="{Binding StartCommand}" Width="100" IsEnabled="{Binding CanStart}" Margin="0,0,8,0" />
+                                        <Button Content="Stop" Command="{Binding StopCommand}" Width="80" IsEnabled="{Binding IsRouting}" />
+                                    </StackPanel>
+                                </Grid>
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+    </DockPanel>
+</Window>

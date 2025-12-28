@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <style>
+      .title { font: 600 20px "Segoe UI", Arial, sans-serif; fill: #ffffff; }
+      .label { font: 500 13px "Segoe UI", Arial, sans-serif; fill: #9eb1ce; }
+      .text { font: 500 14px "Segoe UI", Arial, sans-serif; fill: #9eb1ce; }
+      .name { font: 700 16px "Segoe UI", Arial, sans-serif; fill: #ffffff; }
+      .meta { font: 500 13px "Segoe UI", Arial, sans-serif; fill: #52688f; }
+      .button { font: 600 13px "Segoe UI", Arial, sans-serif; fill: #e8eefb; }
+      .checkbox { font: 500 13px "Segoe UI", Arial, sans-serif; fill: #ffffff; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="720" fill="#0e1625" />
+
+  <rect x="24" y="22" width="120" height="36" rx="6" fill="#1b2b44" />
+  <text x="84" y="45" text-anchor="middle" class="button">Refresh</text>
+  <text x="170" y="46" class="title">Active sessions</text>
+
+  <rect x="24" y="82" width="1152" height="190" rx="8" fill="#14213a" stroke="#1b2b44" />
+
+  <circle cx="50" cy="115" r="6" fill="#4fd18b" />
+  <text x="64" y="120" class="name">Spotify</text>
+  <text x="150" y="120" class="text">spotify</text>
+  <text x="250" y="120" class="meta">PID:</text>
+  <text x="285" y="120" class="text">8420</text>
+  <text x="350" y="120" class="meta">Device:</text>
+  <text x="410" y="120" class="text">Speakers (Realtek)</text>
+
+  <text x="50" y="158" class="label">Select target devices</text>
+  <rect x="50" y="170" width="12" height="12" rx="2" fill="#1b2b44" stroke="#52688f" />
+  <text x="70" y="181" class="checkbox">Speakers (default)</text>
+  <rect x="50" y="192" width="12" height="12" rx="2" fill="#1b2b44" stroke="#52688f" />
+  <text x="70" y="203" class="checkbox">USB DAC Headphones</text>
+  <rect x="50" y="214" width="12" height="12" rx="2" fill="#1b2b44" stroke="#52688f" />
+  <text x="70" y="225" class="checkbox">HDMI Output</text>
+
+  <rect x="980" y="165" width="100" height="32" rx="6" fill="#1b2b44" />
+  <text x="1030" y="186" text-anchor="middle" class="button">Start</text>
+  <rect x="1090" y="165" width="70" height="32" rx="6" fill="#1b2b44" />
+  <text x="1125" y="186" text-anchor="middle" class="button">Stop</text>
+
+  <rect x="24" y="290" width="1152" height="190" rx="8" fill="#14213a" stroke="#1b2b44" />
+
+  <circle cx="50" cy="323" r="6" fill="#4fd18b" />
+  <text x="64" y="328" class="name">Chrome</text>
+  <text x="140" y="328" class="text">chrome</text>
+  <text x="240" y="328" class="meta">PID:</text>
+  <text x="275" y="328" class="text">15012</text>
+  <text x="340" y="328" class="meta">Device:</text>
+  <text x="400" y="328" class="text">Speakers (Realtek)</text>
+
+  <text x="50" y="366" class="label">Select target devices</text>
+  <rect x="50" y="378" width="12" height="12" rx="2" fill="#1b2b44" stroke="#52688f" />
+  <text x="70" y="389" class="checkbox">USB DAC Headphones</text>
+  <rect x="50" y="400" width="12" height="12" rx="2" fill="#1b2b44" stroke="#52688f" />
+  <text x="70" y="411" class="checkbox">Bluetooth Speaker</text>
+
+  <rect x="980" y="373" width="100" height="32" rx="6" fill="#1b2b44" />
+  <text x="1030" y="394" text-anchor="middle" class="button">Start</text>
+  <rect x="1090" y="373" width="70" height="32" rx="6" fill="#1b2b44" />
+  <text x="1125" y="394" text-anchor="middle" class="button">Stop</text>
+</svg>
